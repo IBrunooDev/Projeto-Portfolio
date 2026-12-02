@@ -20,6 +20,22 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Nunca deixa a página ficar mais larga que a tela (celular/tablet) */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@supports (overflow: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
 }
 
 body {
@@ -120,6 +136,7 @@ button {
   color: var(--color-text);
   border-color: var(--color-border-strong);
   background: rgba(var(--color-white-rgb), .04);
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
 }
 
@@ -334,6 +351,7 @@ button {
   border-radius: 20px;
   border: 1px solid rgba(var(--color-white-rgb), .08);
   background: rgba(var(--color-bg-card-rgb), .55);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
   backdrop-filter: blur(18px) saturate(1.4);
   box-shadow: 0 10px 40px rgba(var(--color-black-rgb), .25);
 }
@@ -574,6 +592,7 @@ button {
   position: relative;
   isolation: isolate;
   background: rgba(var(--color-bg-card-rgb), .6);
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   border-radius: 24px;
 }
@@ -787,19 +806,26 @@ main.page h1 {
     right: 0;
     width: min(320px, 100%);
     height: calc(100vh - var(--header-height));
+    height: calc(100dvh - var(--header-height));
     flex-direction: column;
     align-items: stretch;
     padding: var(--space-lg);
     background: var(--color-bg-elevated);
     border-left: var(--border-width) solid var(--color-border);
-    transform: translateX(100%);
-    transition: transform var(--transition-normal);
+    /* Fechado: recortado e invisível, mas SEM sair da tela (evita alargar a página no iPhone) */
+    clip-path: inset(0 0 0 100%);
+    visibility: hidden;
+    pointer-events: none;
+    transition: clip-path var(--transition-normal), visibility 0s linear var(--transition-normal);
     gap: .25rem;
     border-radius: 0 0 20px 20px;
   }
 
   .site-nav.is-open {
-    transform: none;
+    clip-path: inset(0);
+    visibility: visible;
+    pointer-events: auto;
+    transition: clip-path var(--transition-normal), visibility 0s;
   }
 
   /* Ajuste fino do ícone hambúrguer: linhas centralizadas dentro do botão */

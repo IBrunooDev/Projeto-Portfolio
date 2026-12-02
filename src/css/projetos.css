@@ -512,6 +512,7 @@
   border: 1px solid rgba(var(--color-white-rgb), 0.15);
   border-radius: 7px;
   background: rgba(var(--color-bg-deep-rgb), 0.62);
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
 }
 

@@ -160,6 +160,7 @@
   background: rgba(var(--color-bg-card-rgb), 0.68);
   border: 1px solid rgba(var(--color-white-rgb), 0.15);
   border-radius: 15px;
+  -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }

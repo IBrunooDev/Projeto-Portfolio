@@ -667,6 +667,7 @@
   place-items: center;
   padding: 24px;
   background: rgba(var(--color-shade-4-rgb), 0.88);
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
 

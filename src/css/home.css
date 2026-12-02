@@ -19,6 +19,7 @@ code {
   color: var(--color-text-muted);
   border-color: var(--color-border-strong);
   background: rgba(var(--color-white-rgb), .04);
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
 }
 
@@ -197,6 +198,7 @@ code {
   border-radius: 999px;
   font-size: var(--fs-xs);
   font-family: var(--font-mono);
+  -webkit-backdrop-filter: blur(8px);
   backdrop-filter: blur(8px);
   background: rgba(var(--color-white-rgb), .05);
   border-color: rgba(var(--color-white-rgb), .12);
@@ -275,6 +277,7 @@ code {
   z-index: 2;
   border-radius: 999px;
   background: rgba(var(--color-white-rgb), .07);
+  -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   border-color: rgba(var(--color-white-rgb), .15);
 }
@@ -313,6 +316,7 @@ code {
   position: relative;
   isolation: isolate;
   background: rgba(var(--color-bg-card-rgb), .6);
+  -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
   border-radius: 22px;
 }
