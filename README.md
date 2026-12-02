@@ -7,7 +7,7 @@
 ## 📸 Preview
 
 <p align="center">
-<img width="1364" height="601" alt="image" src="https://github.com/user-attachments/assets/05b78ddd-41e4-4b9a-b7de-827fd4c4839d" />
+<img width="1364" height="601" alt="image" src="https://github.com/user-attachments/assets/503558ac-51d6-45da-9943-701c37d30b04" />
 
 </p>
 
