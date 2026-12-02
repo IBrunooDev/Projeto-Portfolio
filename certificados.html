@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IBrunooDev | Certificados</title>
+  <link rel="icon" type="image/x-icon" href="src/img/Avatar-Home/Icon-Bruno-Avatar.png">
+  <link rel="stylesheet" href="src/css/root.css">
+  <link rel="stylesheet" href="src/css/global.css">
+  <link rel="stylesheet" href="src/css/certificados.css" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body data-page="certificados">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><img src="src/img/Avatar-Home/Icon-Bruno-Avatar.png" alt="Bruno Henrique" /></span>
+        <span class="brand-name">Bruno Henrique<span>.dev</span></span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html" data-nav="inicio">Início</a>
+        <a href="sobre.html" data-nav="sobre">Sobre</a>
+        <a href="carreira.html" data-nav="carreira">Carreira</a>
+        <a href="projetos.html" data-nav="projetos">Projetos</a>
+        <a href="skills.html" data-nav="skills">Skills</a>
+        <a href="certificados.html" data-nav="certificados">Certificados</a>
+        <a href="contato.html" data-nav="contato">Contato</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+<main class="page certificates-page">
+  <section class="container">
+
+    <!-- INTRODUÇÃO -->
+    <header class="certificates-intro reveal">
+      <div class="certificates-intro-copy">
+        <p class="page-kicker">
+          <span class="kicker-dot" aria-hidden="true"></span>
+          Formação & aprendizado
+        </p>
+
+        <h1>Conhecimento que vira <span>prática.</span></h1>
+
+        <p class="page-lead">
+          Certificados e cursos que fazem parte da minha jornada na tecnologia,
+          reunindo aprendizados e conhecimentos que venho desenvolvendo ao longo
+          da minha formação.
+        </p>
+
+        <div class="certificates-actions">
+          <a class="cert-btn cert-btn-primary" href="#certificados">
+            Explorar certificados <span aria-hidden="true">↓</span>
+          </a>
+          <a class="cert-btn cert-btn-secondary" href="https://github.com/IBrunooDev"
+             target="_blank" rel="noopener noreferrer">
+            Meu GitHub <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <aside class="certificates-overview" aria-label="Resumo dos certificados">
+        <div class="overview-top">
+          <span class="overview-indicator" aria-hidden="true"></span>
+          <span>PAINEL DE APRENDIZADO</span>
+          <span class="overview-status">ATIVO</span>
+        </div>
+
+        <div class="overview-number">
+          <strong>06</strong>
+          <span>jornada de<br>aprendizado contínuo</span>
+        </div>
+
+        <div class="overview-divider"></div>
+
+        <div class="overview-detail">
+          <span class="detail-icon" aria-hidden="true">⌘</span>
+          <div>
+            <strong>Desenvolvimento Web</strong>
+            <span>Front-End e tecnologias web</span>
+          </div>
+        </div>
+
+        <div class="overview-detail">
+          <span class="detail-icon detail-icon-purple" aria-hidden="true">✳</span>
+          <div>
+            <strong>Aprendizado contínuo</strong>
+            <span>Cursos, prática e evolução profissional</span>
+          </div>
+        </div>
+      </aside>
+    </header>
+
+    <!-- LISTA DE CERTIFICADOS -->
+    <section class="certificates-section" id="certificados" aria-labelledby="certificates-heading">
+      <div class="certificates-section-heading reveal">
+        <div>
+          <p class="section-eyebrow">// FORMAÇÃO</p>
+          <h2 id="certificates-heading">Meus certificados<span>.</span></h2>
+          <p>
+            Consulte os certificados, visualize as imagens em tamanho ampliado
+            ou faça o download dos documentos em PDF.
+          </p>
+        </div>
+
+        <div class="certificates-label">
+          <span class="certificates-label-dot" aria-hidden="true"></span>
+          <span>Certificados</span>
+        </div>
+      </div>
+
+      <!-- Mantidos os IDs para compatibilidade com o JavaScript existente -->
+      <div id="cert-toolbar" class="cert-toolbar reveal" aria-label="Filtros de certificados"></div>
+      <div id="cert-grid" class="cert-grid" aria-live="polite"></div>
+
+      <noscript>
+        <p class="certificates-empty">
+          Ative o JavaScript no navegador para carregar os certificados.
+        </p>
+      </noscript>
+    </section>
+
+  </section>
+</main>
+
+
+  <div id="cert-modal" class="cert-modal" role="dialog" aria-modal="true" aria-label="Certificado">
+    <div class="cert-modal-dialog">
+      <button id="cert-modal-close" class="cert-modal-close" type="button" aria-label="Fechar">×</button>
+      <img id="cert-modal-image" alt="">
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="social-links">
+      <p>&copy; 2026 Bruno Henrique. Todos os direitos reservados.</p>
+        <a href="https://www.linkedin.com/in/brunocarus/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/IBrunooDev" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com/bruu.dev/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/js/navbar.js"></script>
+  <script src="src/js/main.js"></script>
+  <script src="src/js/motion.js"></script>
+  <script src="src/js/certificates.js"></script>
+</body>
+
+</html>

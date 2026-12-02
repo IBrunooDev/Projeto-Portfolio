@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IBrunooDev | Front-End</title>
+  <link rel="icon" type="image/x-icon" href="src/img/Avatar-Home/Icon-Bruno-Avatar.png" />
+  <meta name="description"
+    content="Portfólio de Bruno Henrique, desenvolvedor front-end em formação. Interfaces claras, código organizado e projetos reais." />
+  <link rel="stylesheet" href="src/css/root.css" />
+  <link rel="stylesheet" href="src/css/global.css" />
+  <link rel="stylesheet" href="src/css/home.css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body data-page="inicio">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"><img src="src/img/Avatar-Home/Icon-Bruno-Avatar.png" alt="Bruno Henrique" /></span>
+        <span class="brand-name">Bruno Henrique<span>.dev</span></span>
+      </a>
+      <nav class="site-nav" id="site-nav">
+        <a href="index.html" data-nav="inicio">Início</a>
+        <a href="sobre.html" data-nav="sobre">Sobre</a>
+        <a href="carreira.html" data-nav="carreira">Carreira</a>
+        <a href="projetos.html" data-nav="projetos">Projetos</a>
+        <a href="skills.html" data-nav="skills">Skills</a>
+        <a href="certificados.html" data-nav="certificados">Certificados</a>
+        <a href="contato.html" data-nav="contato">Contato</a>
+      </nav>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+
+  <main>
+    <!-- HERO -->
+    <section class="pro-hero" id="inicio">
+      <div class="orb orb-a px" data-speed="0.12"></div>
+      <div class="orb orb-b px" data-speed="-0.08"></div>
+      <div class="container">
+        <div class="reveal">
+          <span class="pill"><i></i>Aberto a oportunidades · Osasco, SP</span>
+          <h1>Olá, eu sou <span class="grad">Bruno Henrique</span></h1>
+          <p class="role">Desenvolvedor <b data-typed="Front-End|React|Next.js|TypeScript">Front-End</b></p>
+          <p class="lead">Transformo ideias em interfaces modernas, rápidas e responsivas. Busco oportunidade para construir produtos reais.</p>
+          <div class="actions">
+            <a href="projetos.html" class="btn btn-primary">Ver projetos <span aria-hidden="true">↗</span></a>
+            <a href="src/docs/(CV) - Bruno Dev Novo.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Baixar currículo ↓</a>
+            <a href="contato.html" class="btn btn-ghost">Falar comigo</a>
+          </div>
+        </div>
+        <div class="portrait reveal">
+          <div class="px" data-speed="0.05">
+            <div class="img"><img src="src/img/Avatar-Home/Icon-Bruno-Avatar.png" alt="Foto de Bruno Henrique" fetchpriority="high" /></div>
+          </div>
+          <span class="chip c1 px" data-speed="0.14">⚛️ React</span>
+          <span class="chip c2 px" data-speed="-0.1">🟨 JavaScript</span>
+          <span class="chip c3 px" data-speed="0.08">🔷 TypeScript</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- NÚMEROS -->
+    <section class="container stats" aria-label="Resumo">
+      <div class="stat reveal"><strong data-count="06">06+</strong><span>Certificados concluídos</span></div>
+      <div class="stat reveal"><strong>HTML · CSS · JS</strong><span>Base sólida de front-end</span></div>
+      <div class="stat reveal"><strong>React · Next · TS</strong><span>Em evolução constante</span></div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="sec container" id="projetos">
+      <div class="reveal">
+        <span class="label">Projetos em destaque</span>
+        <h2>Ideias colocadas em <span class="grad">prática.</span></h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="m"><img src="src/img/Pagina-Home/Img-Projeto-Valtrix.png" alt="Prévia do projeto financeiro" loading="lazy" /></div>
+          <div class="b">
+            <small>CONTROLE FINANCEIRO</small><h3>Projeto Financeiro</h3>
+            <p>Sistema de controle financeiro focado em organização, automação e facilidade de uso.</p>
+            <div class="tags"><span>React</span><span>Vite</span><span>Supabase</span></div>
+            <a class="go" href="https://github.com/IBrunooDev/Projeto-Controle-financeiro" target="_blank" rel="noopener noreferrer">Ver projeto ↗</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="m"><img src="src/img/Pagina-Home/Img-Projeto-RIFA.GG.png" alt="Prévia da plataforma RIFA.GG" loading="lazy" /></div>
+          <div class="b">
+            <small>APLICAÇÃO WEB</small><h3>RIFA.GG</h3>
+            <p>Plataforma de rifas com interface web e funcionalidades de gerenciamento.</p>
+            <div class="tags"><span>Next.js</span><span>TypeScript</span><span>Supabase</span></div>
+            <a class="go" href="https://github.com/IBrunooDev/Projeto-RIFA.GG" target="_blank" rel="noopener noreferrer">Ver código ↗</a>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="m"><img src="src/img/Pagina-Home/Img-Projeto-LGCWIN.png" alt="Prévia do bot LGC Win" loading="lazy" /></div>
+          <div class="b">
+            <small>AUTOMAÇÃO</small><h3>BOT LGC Win</h3>
+            <p>Bot para Discord com rifas, cupons, comandos e integração com banco de dados.</p>
+            <div class="tags"><span>Node.js</span><span>Discord.js</span><span>Supabase</span></div>
+            <a class="go" href="https://github.com/IBrunooDev/Projeto-BOT" target="_blank" rel="noopener noreferrer">Ver código ↗</a>
+          </div>
+        </article>
+      </div>
+      <div class="more reveal"><a href="projetos.html" class="btn btn-secondary">Ver todos os projetos ↗</a></div>
+    </section>
+
+    <!-- TERMINAL -->
+    <section class="sec container">
+      <div class="term-wrap">
+        <div class="reveal">
+          <span class="label">Extra</span>
+          <h2>Explore pelo <span class="grad">terminal.</span></h2>
+          <p>Digite <code>help</code> para ver os comandos e navegar pelo portfólio.</p>
+        </div>
+        <div class="terminal reveal">
+
+          <div class="terminal-bar">
+
+            <div class="terminal-dots" aria-hidden="true">
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+
+            <span class="terminal-title">ibrunoodev — terminal</span>
+
+            <span class="terminal-language">.root</span>
+
+          </div>
+
+          <div class="terminal-screen" id="terminal-screen">
+
+            <div class="terminal-output">
+              <div class="terminal-line terminal-welcome">
+                Bem-vindo ao terminal do IBrunooDev.
+              </div>
+
+              <div class="terminal-line terminal-muted">
+                Digite help para ver os comandos disponíveis.
+              </div>
+            </div>
+
+            <div class="terminal-row">
+              <span class="terminal-prompt">bruno@dev:~$</span>
+
+              <input id="terminal-input" class="terminal-input" type="text" autocomplete="off" spellcheck="false"
+                aria-label="Digite um comando do terminal" placeholder="help" />
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="sec container" style="padding-top:0">
+      <div class="cta reveal">
+        <span class="label">Vamos conversar?</span>
+        <h2>Pronto para somar na <span class="grad">sua equipe.</span></h2>
+        <p>Estou disponível para vagas de front-end júnior, estágio e projetos.</p>
+        <div class="actions">
+          <a href="contato.html" class="btn btn-primary">Entrar em contato ↗</a>
+          <a href="https://www.linkedin.com/in/brunocarus/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/IBrunooDev" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="social-links">
+        <p>&copy; 2026 Bruno Henrique. Todos os direitos reservados.</p>
+        <a href="https://www.linkedin.com/in/brunocarus/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/IBrunooDev" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.instagram.com/bruu.dev/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="src/js/navbar.js"></script>
+  <script src="src/js/main.js"></script>
+  <script src="src/js/terminal.js"></script>
+  <script src="src/js/motion.js"></script>
+</body>
+
+</html>
